@@ -1,0 +1,107 @@
+<index.html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz ENEM 2025 – Descubra se você está pronto!</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #0a0f1c;
+      color: #ffffff;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 50px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-top: 1.5rem;
+      color: #00aaff;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 600px;
+      height: 800px;
+      border: none;
+      border-radius: 12px;
+      margin-top: 1rem;
+      box-shadow: 0 0 25px rgba(0, 170, 255, 0.4);
+    }
+
+    .ebook-section {
+      margin-top: 3rem;
+      max-width: 600px;
+      padding: 0 1rem;
+    }
+
+    .ebook-section img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(0, 170, 255, 0.3);
+      margin-bottom: 1rem;
+    }
+
+    .cta-text {
+      font-size: 1.2rem;
+      color: #d9e6ff;
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .cta {
+      background: linear-gradient(90deg, #007BFF, #00C6FF);
+      color: #ffffff;
+      padding: 1rem 2.5rem;
+      border: none;
+      border-radius: 40px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 20px rgba(0, 150, 255, 0.4);
+    }
+
+    .cta:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(0, 200, 255, 0.6);
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #7a8fa6;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎯 Descubra se Você Está Pronto para Gabaritar o ENEM 2025!</h1>
+
+  <iframe src="https://form.typeform.com/to/hAGmhbaI#first_name=xxxxx&phone_number=xxxxx"></iframe>
+
+  <div class="ebook-section">
+    <img src="COLOQUE_AQUI_O_LINK_DA_CAPA_DO_SEU_EBOOK" alt="Capa do E-book 50+ Dicas Infalíveis para Gabaritar o ENEM 2025">
+    <p class="cta-text">
+      🚀 Parabéns por completar o quiz! Agora é a hora de dar o próximo passo.  
+      Tenha acesso às <strong>50+ dicas mais poderosas</strong> para gabaritar o ENEM 2025 e aumentar suas chances de entrar na faculdade dos sonhos!
+    </p>
+
+    <a href="https://pay.herospark.com/50-dicas-infaliveis-para-gabaritar-o-enem-2025-475920" 
+       class="cta" target="_blank">
+       📘 Quero meu E-book Agora!
+    </a>
+  </div>
+
+  <footer>
+    © 2025 – Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
